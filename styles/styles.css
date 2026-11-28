@@ -40,6 +40,7 @@ h2 {
 
 aside {
     width: 25rem;
+    border: 2px solid darkcyan;
     text-align: center;
     position: relative;
     grid-column: 1/2;
@@ -59,8 +60,9 @@ p {
 }
 
 main {
-    max-width: 800px;
+    max-width: 840px;
     grid-column: 2/3;
+    margin: 1rem;
 }
 
 main img {
@@ -96,4 +98,5 @@ footer {
 .grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    align-items: center;
 }
