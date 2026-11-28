@@ -117,6 +117,7 @@ article {
 .hero article img {
     width: 125px;
     height: auto;
+    float: right;
 }
 
 .hero article p {
