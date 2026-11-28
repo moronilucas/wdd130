@@ -78,6 +78,7 @@ article {
 }
 
 .hero > img {
+    float: right;
     display: block;
     width: 100%;
     height: 500px;
