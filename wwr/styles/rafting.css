@@ -59,7 +59,7 @@ nav ul {
 }
 
 nav a {
-    color: white;
+    color: var(--secondary-color);
     text-decoration: none;
     padding: 10px;
 }
@@ -70,8 +70,6 @@ article {
     margin: 16px;
     padding: 8px;
 }
-
-/* HERO */
 
 .hero {
     position: relative;
