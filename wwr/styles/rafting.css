@@ -208,3 +208,139 @@ footer p {
     height: 30px;
     object-fit: contain;
 }
+
+.company-info {
+    text-align: center;
+    margin: 16px auto;
+}
+
+.company-info h1 {
+    position: static;
+    background-color: transparent;
+    color: var(--primary-color);
+    opacity: 1;
+    padding: 8px;
+}
+
+.company-info p {
+    margin: 4px;
+    padding: 0;
+    font-weight: bold;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.map {
+    width: 100%;
+}
+
+.map iframe {
+    width: 100%;
+    height: 310px;
+    border: 0;
+}
+
+.contact-form {
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+}
+
+.contact-form form {
+    display: grid;
+    grid-template-columns: 85px 1fr;
+    gap: 12px;
+    align-items: center;
+}
+
+.contact-form label {
+    font-weight: normal;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-family: var(--body-font);
+}
+
+.contact-form fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-form fieldset label {
+    display: block;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.purpose-label {
+    grid-row: span 1;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .subscribe,
+.contact-form button {
+    grid-column: 1 / 3;
+}
+
+.contact-form button {
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: var(--secondary-color);
+}
+
+.employees {
+    text-align: center;
+    background-color: #f5f5f5;
+    border: 1px solid #999;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+.employee-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.employee-gallery figure {
+    margin: 10px 0;
+}
+
+.employee-gallery img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.employee-gallery figcaption {
+    margin-top: 5px;
+    color: var(--primary-color);
+}
